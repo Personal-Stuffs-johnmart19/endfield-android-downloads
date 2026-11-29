@@ -1,0 +1,28 @@
+{
+  "platform": "android",
+  "version": "1.7.2",
+  "version_code": 71,
+  "files": [
+    {
+      "path": "payload/android-1.7.2-v71/native/boot.config",
+      "bytes": 4374,
+      "sha256": "2f8d0b7904cd86241d9d490f78438a1eac80bc08f8c25b599352404d04a4b0b0",
+      "apk": "base.apk",
+      "member": "assets/bin/Data/boot.config"
+    },
+    {
+      "path": "payload/android-1.7.2-v71/native/global-metadata.dat",
+      "bytes": 65247548,
+      "sha256": "5c810bf814facb15aee47f19b914a61787296bb34ab3ee4dd6a1f75bad2eb9e8",
+      "apk": "base.apk",
+      "member": "assets/bin/Data/Managed/Metadata/global-metadata.dat"
+    },
+    {
+      "path": "payload/android-1.7.2-v71/native/libil2cpp.so",
+      "bytes": 494238832,
+      "sha256": "612e417fb80e18d448e7fcb0caedb0071db2a6bce203dc35d74b3903370a338c",
+      "apk": "split_config.arm64_v8a.apk",
+      "member": "lib/arm64-v8a/libil2cpp.so"
+    }
+  ]
+}

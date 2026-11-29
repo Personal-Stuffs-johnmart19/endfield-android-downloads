@@ -1,0 +1,38 @@
+{
+  "platform": "android",
+  "version": "1.7.2",
+  "version_code": 71,
+  "package": "com.gryphline.endfield.gp",
+  "files": [
+    {
+      "path": "payload/android-1.7.2-v71/packages/base.apk",
+      "bytes": 86780338,
+      "sha256": "f7fc6f86f05181e8c8eb96a737c35aa06234c533b5a56b3ec0396e73a97a415c",
+      "source": "installed Android APK"
+    },
+    {
+      "path": "payload/android-1.7.2-v71/packages/split_assetpack.apk",
+      "bytes": 1427669184,
+      "sha256": "f0d7b045b593f71ecf1d7c154c31e835932d17b32de600d57567cb313ffd9373",
+      "source": "installed Android APK"
+    },
+    {
+      "path": "payload/android-1.7.2-v71/packages/split_config.arm64_v8a.apk",
+      "bytes": 165239219,
+      "sha256": "38cae482287884b07d00a2d51946dd72d12ec805ebd2f19466076e3348a0364c",
+      "source": "installed Android APK"
+    },
+    {
+      "path": "payload/android-1.7.2-v71/packages/split_gpdeku.apk",
+      "bytes": 119049,
+      "sha256": "1de8d82fb03719ed4cbec5d4a7c6b20256f52815832d8b6d65d86d4d1467edfa",
+      "source": "installed Android APK"
+    },
+    {
+      "path": "payload/android-1.7.2-v71/packages/split_gpdeku.config.arm64_v8a.apk",
+      "bytes": 172453,
+      "sha256": "559a9802cbd6e98318e6747b5838ae546f5c894a1c3197fb451dce1553cc4ea5",
+      "source": "installed Android APK"
+    }
+  ]
+}

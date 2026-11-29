@@ -1,0 +1,10 @@
+{
+  "files": [
+    {
+      "path": "payload/android-1.7.2-v71/metadata/production-updater.json",
+      "bytes": 21,
+      "sha256": "20274d1dfcaa111adaad9f8c89035b7221d8b4a82ee4e5fdb82f523b19a81010",
+      "url": "https://game-config.gryphline.com/api/remote_config/1104/prod/default/Android/gameupdate-remote-config"
+    }
+  ]
+}

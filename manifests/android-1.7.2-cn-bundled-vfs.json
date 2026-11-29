@@ -1,0 +1,583 @@
+{
+  "apk": {
+    "bytes": 1651801810,
+    "sha256": "9714f2d04df4e45a98510fee922c756853ef7e8ef2b17a91e82bdde3f1afeaff"
+  },
+  "files": [
+    {
+      "apk_entry": "assets/VFS/07A1BB91/07A1BB91.blc",
+      "bytes": 403,
+      "path": "VFS/07A1BB91/07A1BB91.blc",
+      "sha256": "7786ad9516bee18255d463d492968d650a8949056593a5606359720d0ad5f951",
+      "zip_crc32": "4ca7793c"
+    },
+    {
+      "apk_entry": "assets/VFS/07A1BB91/76613C95B0A3828D0DAFC162F25D1E55.chk",
+      "bytes": 102054,
+      "path": "VFS/07A1BB91/76613C95B0A3828D0DAFC162F25D1E55.chk",
+      "sha256": "c7639defbf339f97e069b8026c404dd605f4ffe09922108c3eed44a33162c8a4",
+      "zip_crc32": "faf950f2"
+    },
+    {
+      "apk_entry": "assets/VFS/07A1BB91/AD72BD220F11FD70AA8AF699E3D42F0A.chk",
+      "bytes": 7704472,
+      "path": "VFS/07A1BB91/AD72BD220F11FD70AA8AF699E3D42F0A.chk",
+      "sha256": "a13f95f913c1506527cb15a63250fa71a4d77fa2188c685f1daad8b9ba8d4de5",
+      "zip_crc32": "0d6b0338"
+    },
+    {
+      "apk_entry": "assets/VFS/0CE8FA57/0CE8FA57.blc",
+      "bytes": 134292,
+      "path": "VFS/0CE8FA57/0CE8FA57.blc",
+      "sha256": "431a89ecdd9329b7d8c479cec9405671cd7018c1fdb7cc0aa20797ec88112731",
+      "zip_crc32": "34621205"
+    },
+    {
+      "apk_entry": "assets/VFS/0CE8FA57/C1214986A614CB3596850A0710CB31D8.chk",
+      "bytes": 188365373,
+      "path": "VFS/0CE8FA57/C1214986A614CB3596850A0710CB31D8.chk",
+      "sha256": "2cde58d7db8000d9a81f3236d8a377a2fddb83be207a82d483952b39b5d683c8",
+      "zip_crc32": "e774e8ac"
+    },
+    {
+      "apk_entry": "assets/VFS/1CDDBF1F/1CDDBF1F.blc",
+      "bytes": 240,
+      "path": "VFS/1CDDBF1F/1CDDBF1F.blc",
+      "sha256": "5034644b67373402a68955c7c932a321985a50ed5164eb28b81085dec4bd1c2a",
+      "zip_crc32": "073efcd4"
+    },
+    {
+      "apk_entry": "assets/VFS/1CDDBF1F/EA817897EC9B082FFDEB4BD4A0A10CFC.chk",
+      "bytes": 54211867,
+      "path": "VFS/1CDDBF1F/EA817897EC9B082FFDEB4BD4A0A10CFC.chk",
+      "sha256": "70831ebea01c08a51399dcfb36719d9d7a7e2d1d81bd75dd60abd5de155eb81a",
+      "zip_crc32": "e5f8e027"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/1ED5A3018CBB203C917C2640FBA908B0.chk",
+      "bytes": 56448,
+      "path": "VFS/23D53F5D/1ED5A3018CBB203C917C2640FBA908B0.chk",
+      "sha256": "f06c4b3500730d13600c269e5970d9bc789a923d6a22da5378c1e302cf882667",
+      "zip_crc32": "bc4913c1"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/23D53F5D.blc",
+      "bytes": 423275,
+      "path": "VFS/23D53F5D/23D53F5D.blc",
+      "sha256": "e3b9ce612f8b403ae9db0e69a8c9951a86b4a3a67f2401af27f08b73463995bf",
+      "zip_crc32": "8e7ac543"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/4AB02C71512642D94A5EFCF2A0E73325.chk",
+      "bytes": 269120,
+      "path": "VFS/23D53F5D/4AB02C71512642D94A5EFCF2A0E73325.chk",
+      "sha256": "ee899f4d4a04d600e947fd338190412688d5e8c3f0e1493c5bde225e411e809a",
+      "zip_crc32": "f0487902"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/8BFEF1AE8D41BEC09B8A9AAB294AF490.chk",
+      "bytes": 34609,
+      "path": "VFS/23D53F5D/8BFEF1AE8D41BEC09B8A9AAB294AF490.chk",
+      "sha256": "cf94aa7b44253c67f4127ab714d24d1092c36c976231d85d567d342678c82b79",
+      "zip_crc32": "ef51fc19"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/8F94112E69CA6667F65D8A009F9F3128.chk",
+      "bytes": 307440,
+      "path": "VFS/23D53F5D/8F94112E69CA6667F65D8A009F9F3128.chk",
+      "sha256": "01e2521110af27dc15627685b7a711e8dbf459bf16efb0e1262f5fc91eaf0df6",
+      "zip_crc32": "64d1ea28"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/A239D97F4D7A505F007E3319FC632657.chk",
+      "bytes": 324,
+      "path": "VFS/23D53F5D/A239D97F4D7A505F007E3319FC632657.chk",
+      "sha256": "695526b3ed7cccfd2b705eed1e4f25f4104e5227cf2d84da0e52bd9ba2af2b31",
+      "zip_crc32": "9b854cdb"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/A828731065CD2DAE0598A393E847246C.chk",
+      "bytes": 3798,
+      "path": "VFS/23D53F5D/A828731065CD2DAE0598A393E847246C.chk",
+      "sha256": "66c12006b254d6c38a6f868f4ad49916b8bbea8a1ba98fe14e85530031c90a82",
+      "zip_crc32": "45ca1ebc"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/B354CA0D58E7899238D2FFC80953397A.chk",
+      "bytes": 277841,
+      "path": "VFS/23D53F5D/B354CA0D58E7899238D2FFC80953397A.chk",
+      "sha256": "2e3510174497139f9bdd527e98deb9b13bf05e7a1029a952e63bdd040418875b",
+      "zip_crc32": "657c6250"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/E65C0017B74A55822E2847258B3F7D4B.chk",
+      "bytes": 864,
+      "path": "VFS/23D53F5D/E65C0017B74A55822E2847258B3F7D4B.chk",
+      "sha256": "7222775920f0f1759b538abe4f1a64611a605eb8b70e2ea46ecec4d11b5afa60",
+      "zip_crc32": "abaab502"
+    },
+    {
+      "apk_entry": "assets/VFS/23D53F5D/FD6DDB7EB449505B8B191CE7840052FD.chk",
+      "bytes": 520,
+      "path": "VFS/23D53F5D/FD6DDB7EB449505B8B191CE7840052FD.chk",
+      "sha256": "db3e917d1b02238d177c64eacd9e15857e39d3a1dd7d1ded2e8362eeb49ca40b",
+      "zip_crc32": "8891504f"
+    },
+    {
+      "apk_entry": "assets/VFS/24ED34CF/24ED34CF.blc",
+      "bytes": 1070,
+      "path": "VFS/24ED34CF/24ED34CF.blc",
+      "sha256": "f420eafa867bdafd1ee0c443dc6267af53b054e3341cedc6340a80b9fed84b8b",
+      "zip_crc32": "392adc27"
+    },
+    {
+      "apk_entry": "assets/VFS/24ED34CF/309658E611DCD0A4A4A4A62194DDACD8.chk",
+      "bytes": 1943929,
+      "path": "VFS/24ED34CF/309658E611DCD0A4A4A4A62194DDACD8.chk",
+      "sha256": "1025c0b840832ab28674b3ae9823361725e44e623724191a95cea2beb908a752",
+      "zip_crc32": "658b8f18"
+    },
+    {
+      "apk_entry": "assets/VFS/24ED34CF/34947DDEAE08EF0D90D4638D720EFE41.chk",
+      "bytes": 109568726,
+      "path": "VFS/24ED34CF/34947DDEAE08EF0D90D4638D720EFE41.chk",
+      "sha256": "4179da273f0cb8b23c2df5a6127117976a5900f9c98946da8a245a8406fad9d6",
+      "zip_crc32": "624c1fe2"
+    },
+    {
+      "apk_entry": "assets/VFS/3C9D9D2D/3C9D9D2D.blc",
+      "bytes": 245,
+      "path": "VFS/3C9D9D2D/3C9D9D2D.blc",
+      "sha256": "9b83fa7c2e0f22e2feedc2456dc57fd731e60e7be1972405ddbd26011b3fc0aa",
+      "zip_crc32": "83183588"
+    },
+    {
+      "apk_entry": "assets/VFS/3C9D9D2D/67C1BCA59E47AE2D571003975970D3E4.chk",
+      "bytes": 475500,
+      "path": "VFS/3C9D9D2D/67C1BCA59E47AE2D571003975970D3E4.chk",
+      "sha256": "3741b64ea638c3b5631317d87111ab71eb109e9c27a989c54dd074439dd1ea52",
+      "zip_crc32": "3bbfd7e9"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/083BC75185702959B170FC1D334186FD.chk",
+      "bytes": 12965291,
+      "path": "VFS/7064D8E2/083BC75185702959B170FC1D334186FD.chk",
+      "sha256": "78bb9b501189e1babe6170976b9062fa712844222fe1bc6e2a7ac0e9b396f234",
+      "zip_crc32": "77a8cea0"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/0908D1CE6AB9CF83182645D098C1BB6F.chk",
+      "bytes": 39633,
+      "path": "VFS/7064D8E2/0908D1CE6AB9CF83182645D098C1BB6F.chk",
+      "sha256": "cc3b77474638c8e7d54bcd80c38e317200e0d77f2bd0d1d6c33579eb35087400",
+      "zip_crc32": "b4ab9df7"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/0940375CB6A713B1258CFCB4DA8D917D.chk",
+      "bytes": 32889385,
+      "path": "VFS/7064D8E2/0940375CB6A713B1258CFCB4DA8D917D.chk",
+      "sha256": "b090a6bafc9a65f61665a4cae83521554f9600a8be0d616a853471d16e4a0e0c",
+      "zip_crc32": "2d992a23"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/09BC790C2B8C8A3117EB661B3E0E6EDC.chk",
+      "bytes": 83206044,
+      "path": "VFS/7064D8E2/09BC790C2B8C8A3117EB661B3E0E6EDC.chk",
+      "sha256": "a8e013770f702a7386334e635976c39305d47df29984847f060b1b021541f63a",
+      "zip_crc32": "2fd6903d"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/0C12A5956D5F8C4E598021DD2CD5B8CD.chk",
+      "bytes": 1831498,
+      "path": "VFS/7064D8E2/0C12A5956D5F8C4E598021DD2CD5B8CD.chk",
+      "sha256": "83ac881204fe6d009d2a07fc33251d3e3b6af3eaeea24993e3914f4d7daa0212",
+      "zip_crc32": "48816409"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/1E1744A4E4748F9290DEC20FEB7142AD.chk",
+      "bytes": 639058,
+      "path": "VFS/7064D8E2/1E1744A4E4748F9290DEC20FEB7142AD.chk",
+      "sha256": "1fe6e53b5b54b9e3dbe215fd3ab2327c4dafb36669365b3c24dbd78d15957422",
+      "zip_crc32": "cbf1604b"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/27515036BBAC1F42C2060E2047AD5EFF.chk",
+      "bytes": 1151118,
+      "path": "VFS/7064D8E2/27515036BBAC1F42C2060E2047AD5EFF.chk",
+      "sha256": "cfedcf289b94c9201e921c8c40d0e813e0090b68e58733d70b47cdeb89a300c7",
+      "zip_crc32": "ad6b6c2a"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/3CB2D6132CA5E3A642D2A14625DA6861.chk",
+      "bytes": 124200301,
+      "path": "VFS/7064D8E2/3CB2D6132CA5E3A642D2A14625DA6861.chk",
+      "sha256": "7c56103daefadde656e0fdcac17de04a149754cf9d82392d72b8bfaa94f1e396",
+      "zip_crc32": "0cd2acd4"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/67E9758C228FC8A3B3401F5CFF7DCAA0.chk",
+      "bytes": 7141849,
+      "path": "VFS/7064D8E2/67E9758C228FC8A3B3401F5CFF7DCAA0.chk",
+      "sha256": "ac5e19d885130e0c232027b44e05a2c5677b681980c00988fcf76d29302c2025",
+      "zip_crc32": "16147a76"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/6C35068363DBD5B638526A879EB9CAFD.chk",
+      "bytes": 3863578,
+      "path": "VFS/7064D8E2/6C35068363DBD5B638526A879EB9CAFD.chk",
+      "sha256": "df2a777c21306882abe3145b5f488c5ca8bca7138693e61a0569d385aab96201",
+      "zip_crc32": "3b672e5d"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/701F0851ACE1F6D4F1DE426CFD5D1A9D.chk",
+      "bytes": 37456,
+      "path": "VFS/7064D8E2/701F0851ACE1F6D4F1DE426CFD5D1A9D.chk",
+      "sha256": "0f0b7c8d9cae2f7381b55dc3e261f5ea261284321b2778b404dca7b7694224e0",
+      "zip_crc32": "468457af"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/7064D8E2.blc",
+      "bytes": 32544351,
+      "path": "VFS/7064D8E2/7064D8E2.blc",
+      "sha256": "acd6b01ec5af3dedfaec9eaf75166de03ae793d05496446147622e498f48efd2",
+      "zip_crc32": "46d584bc"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/784CD6F123D65D4A7D9AC2359868ED85.chk",
+      "bytes": 9177375,
+      "path": "VFS/7064D8E2/784CD6F123D65D4A7D9AC2359868ED85.chk",
+      "sha256": "8ba0b9bc5a0261dadcdb6304fad4dccf706b10340927a083e5ca02d117f79bdb",
+      "zip_crc32": "f8b42e38"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/9AB27698966B9892A1FA564246FC9CBE.chk",
+      "bytes": 165573214,
+      "path": "VFS/7064D8E2/9AB27698966B9892A1FA564246FC9CBE.chk",
+      "sha256": "1b240cd0fcc755c2ccbe94057d690fb84c44adaa89a4816247cf66fed03ec19d",
+      "zip_crc32": "79b96d84"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/B0691F0DBEF3810BBBC5C3A82D20AF88.chk",
+      "bytes": 41266965,
+      "path": "VFS/7064D8E2/B0691F0DBEF3810BBBC5C3A82D20AF88.chk",
+      "sha256": "b68cdf0740842c1c728557b5ac8d2871d20ca9444cb8b35c84158f558cf99c9a",
+      "zip_crc32": "212ad8c5"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/BF5CA80D66E90BC3C8183CBA929F2DD0.chk",
+      "bytes": 115342408,
+      "path": "VFS/7064D8E2/BF5CA80D66E90BC3C8183CBA929F2DD0.chk",
+      "sha256": "783c56e44e77061e9b294f09b858e4dafc1b96fcb19269f3bd657a70bcfc15f3",
+      "zip_crc32": "c35bfe2b"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/CEDABE722DC070B8ACA9E7A6A3AEC75D.chk",
+      "bytes": 33494440,
+      "path": "VFS/7064D8E2/CEDABE722DC070B8ACA9E7A6A3AEC75D.chk",
+      "sha256": "017afe0687ad5c73f0fea5cc3229f565d4d63e313faebb939cfb9cc0547933e4",
+      "zip_crc32": "8763056c"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/E3E5CB64210019B7E0FA9C6C66788B6E.chk",
+      "bytes": 155251330,
+      "path": "VFS/7064D8E2/E3E5CB64210019B7E0FA9C6C66788B6E.chk",
+      "sha256": "5057aacee7c68638b862429edb792babf2005df5ef9001d1e8937b24c041a49a",
+      "zip_crc32": "7e3b9a92"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/E40127F45773087020619E90BCEDAC62.chk",
+      "bytes": 582943,
+      "path": "VFS/7064D8E2/E40127F45773087020619E90BCEDAC62.chk",
+      "sha256": "22bbadd1795358c773bc500afe9bee5c5fe27940f77d1bc926fb6552275739d4",
+      "zip_crc32": "6318de5e"
+    },
+    {
+      "apk_entry": "assets/VFS/7064D8E2/EFEB8B4F36309ADBD5AC3E3A6913D8D9.chk",
+      "bytes": 14062641,
+      "path": "VFS/7064D8E2/EFEB8B4F36309ADBD5AC3E3A6913D8D9.chk",
+      "sha256": "b3039328941216032bde144c51572161cdb18fed6825b244043ce5a6c3d4a397",
+      "zip_crc32": "bbf65ac0"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/081647CD1D95AC20B10B1CDFE2926789.chk",
+      "bytes": 3441029,
+      "path": "VFS/A63D7E6A/081647CD1D95AC20B10B1CDFE2926789.chk",
+      "sha256": "bb1c134e8f4c8f68c418c4d7663e0f30bbcdd0cf377738bb03f29a2a9d9d3f8d",
+      "zip_crc32": "60c54020"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/23558AD34BC64F5C8D35027523759E25.chk",
+      "bytes": 964658,
+      "path": "VFS/A63D7E6A/23558AD34BC64F5C8D35027523759E25.chk",
+      "sha256": "0c2b077986d25ada817fb7ac5c4ef5fd59401f1ebd6970baa921c7fe07f5e22f",
+      "zip_crc32": "129d75af"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/3A0C67C0C24DEABF7274E1817931A1F7.chk",
+      "bytes": 23319,
+      "path": "VFS/A63D7E6A/3A0C67C0C24DEABF7274E1817931A1F7.chk",
+      "sha256": "ba3a9df8fdecbc232205516f3f8863a9be2c454bc0ea71e4d408ac1ba6e12888",
+      "zip_crc32": "319ff9f2"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/507A93AE0A889730D91BD2C58E2946DE.chk",
+      "bytes": 3000457,
+      "path": "VFS/A63D7E6A/507A93AE0A889730D91BD2C58E2946DE.chk",
+      "sha256": "182ac390472bd04cc571374955a1733099471ebfd7bdd1747b7d6d4c2abb5c28",
+      "zip_crc32": "4add57b1"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/51C64B458867D4E0559AD7E27B2AE1F1.chk",
+      "bytes": 4086780,
+      "path": "VFS/A63D7E6A/51C64B458867D4E0559AD7E27B2AE1F1.chk",
+      "sha256": "5592e066714757b67280407bbc738af2abc516c2b63377f9d823f722453d29a8",
+      "zip_crc32": "710300be"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/5C6BDDD05475C765B9C844D223667BB1.chk",
+      "bytes": 3721582,
+      "path": "VFS/A63D7E6A/5C6BDDD05475C765B9C844D223667BB1.chk",
+      "sha256": "59eb7a73bc9cabb6e2edd9a59e3073495b6b484d7b90175e44e728bfba96e18d",
+      "zip_crc32": "e5c32f88"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/68A49B9981A9774177BDD97363A26483.chk",
+      "bytes": 2971243,
+      "path": "VFS/A63D7E6A/68A49B9981A9774177BDD97363A26483.chk",
+      "sha256": "db95c9e1db38f39860f3ee556440879ee31692d8c7c2e3e14a43207d4e44665c",
+      "zip_crc32": "fe50f905"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/6BFC22B1E3A2D5B317A42ECEF4430C78.chk",
+      "bytes": 2367071,
+      "path": "VFS/A63D7E6A/6BFC22B1E3A2D5B317A42ECEF4430C78.chk",
+      "sha256": "b2035a8c8c1e4316bf20bc8d399a8a4ebde9135e3f7ba4e1a9e03f06d13f5137",
+      "zip_crc32": "01785d30"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/7F5FD6A88FA1BA203FD215D6256974C5.chk",
+      "bytes": 18764529,
+      "path": "VFS/A63D7E6A/7F5FD6A88FA1BA203FD215D6256974C5.chk",
+      "sha256": "f856f6b8624773dce6293ec7acf894a4aefba67a2c9ff2913fdc58b622f9281e",
+      "zip_crc32": "b4851789"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/934D32660C9C4F4C707D1C6533F49567.chk",
+      "bytes": 10521090,
+      "path": "VFS/A63D7E6A/934D32660C9C4F4C707D1C6533F49567.chk",
+      "sha256": "7a17b26a47ef411a89d7bf1f09fbb6a45a506e6005079308819c13435738beeb",
+      "zip_crc32": "8d666040"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/A63D7E6A.blc",
+      "bytes": 36361,
+      "path": "VFS/A63D7E6A/A63D7E6A.blc",
+      "sha256": "022a2d44cfb9b823593fed94f21f715acc0e8bcdf0232d923b1730c9009656e1",
+      "zip_crc32": "8ebb09dd"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/C505D15CE74568B1F373E2F933E67CF7.chk",
+      "bytes": 1329157,
+      "path": "VFS/A63D7E6A/C505D15CE74568B1F373E2F933E67CF7.chk",
+      "sha256": "6ec15015e9e6ead59fa91520374c7ebb7e014ef762b832278a00099f602bbf9a",
+      "zip_crc32": "de5c9c31"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/F2680C4FB4BDAF86378D8AC418C87663.chk",
+      "bytes": 40087913,
+      "path": "VFS/A63D7E6A/F2680C4FB4BDAF86378D8AC418C87663.chk",
+      "sha256": "e51b893d34ce8ed723fe17a7d53e6a1432ff62c4890d60571b67f81223117867",
+      "zip_crc32": "68b1d64f"
+    },
+    {
+      "apk_entry": "assets/VFS/A63D7E6A/F63840305C44B77720663915287B0528.chk",
+      "bytes": 12868226,
+      "path": "VFS/A63D7E6A/F63840305C44B77720663915287B0528.chk",
+      "sha256": "34d0e62667f9d31df3e33d28774298ffde7423335c2dd45e0e7b90a046fec1bb",
+      "zip_crc32": "e76d7405"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/0BF954EEC09A624D86D38006DD6AB3FF.chk",
+      "bytes": 190977,
+      "path": "VFS/C3442D43/0BF954EEC09A624D86D38006DD6AB3FF.chk",
+      "sha256": "79f1a535355928ce9df0133d9fc0c7a0f2e905b43da0c588e105ea63cac44fd9",
+      "zip_crc32": "728bf70e"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/1F8E48236322C5912F2B4F38F45F218A.chk",
+      "bytes": 170294,
+      "path": "VFS/C3442D43/1F8E48236322C5912F2B4F38F45F218A.chk",
+      "sha256": "363829f6df3e909b3cba9fa04d84a9b474c834d0e83669a4cb01cbc83d6ac6c7",
+      "zip_crc32": "5f3582e5"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/257B73BACDD9718EC6FC9360EF72398A.chk",
+      "bytes": 699372,
+      "path": "VFS/C3442D43/257B73BACDD9718EC6FC9360EF72398A.chk",
+      "sha256": "e6822a910005d29923358ba4fb7c7c93f0e0c4d3449472fb321d9989a405e298",
+      "zip_crc32": "e2371ad7"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/3C7B314660CB574F2968FBB9C5B4BED0.chk",
+      "bytes": 261649,
+      "path": "VFS/C3442D43/3C7B314660CB574F2968FBB9C5B4BED0.chk",
+      "sha256": "bae974f0755980966814f9a3f542a860830305162d02a00f3c2a6281cefa99a7",
+      "zip_crc32": "db61094d"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/427F24296EFCFF3E44711439374446A1.chk",
+      "bytes": 555176,
+      "path": "VFS/C3442D43/427F24296EFCFF3E44711439374446A1.chk",
+      "sha256": "0fac4240c9479df273e5d024be5c320d65584c8f6071d3a480873428fd33f81b",
+      "zip_crc32": "fb9a4490"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/4E9B6B91FA5B17B63501139E9129CADD.chk",
+      "bytes": 469236,
+      "path": "VFS/C3442D43/4E9B6B91FA5B17B63501139E9129CADD.chk",
+      "sha256": "fb6966388fffadad463e10ae999376c12f6d61bf1186d031477ec8d2dc3ff038",
+      "zip_crc32": "9a488c9f"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/62BACE4B02595A8B02C09DC80E4BD1A6.chk",
+      "bytes": 1390669,
+      "path": "VFS/C3442D43/62BACE4B02595A8B02C09DC80E4BD1A6.chk",
+      "sha256": "08e1ba642c188638e115c4286bbe6ebb885502fc91e847897def6c1626dde0f4",
+      "zip_crc32": "95dd63ef"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/8811AE1EFAD29E4015FBFB2E025EC374.chk",
+      "bytes": 247079,
+      "path": "VFS/C3442D43/8811AE1EFAD29E4015FBFB2E025EC374.chk",
+      "sha256": "d6211ef75d0d299aa606e44f0e31fbb94c2a7d49ea349c429bb23993f6367817",
+      "zip_crc32": "84475d9b"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/8A52234541102A6C667B74B56785A1CA.chk",
+      "bytes": 416875,
+      "path": "VFS/C3442D43/8A52234541102A6C667B74B56785A1CA.chk",
+      "sha256": "5063727441e5f1b690eb367ad8fde3fb19f192e4e5a094a2ba93832c1ef3e041",
+      "zip_crc32": "2ba6cea5"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/B4DB7CABB6C407B281339B871AE49DF8.chk",
+      "bytes": 913124,
+      "path": "VFS/C3442D43/B4DB7CABB6C407B281339B871AE49DF8.chk",
+      "sha256": "8ca4bb0ffaeced132728b87dd55510897c3d5e7245ace895643696b3be56b9c1",
+      "zip_crc32": "79c25ce6"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/B5E7B59B38C4B0ACB0C87EF998C3DF92.chk",
+      "bytes": 2649907,
+      "path": "VFS/C3442D43/B5E7B59B38C4B0ACB0C87EF998C3DF92.chk",
+      "sha256": "c27cc8cdf8397ce8a54793670b9e96e733569ce570d3215a5adf9088ce18b237",
+      "zip_crc32": "184575e5"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/C3442D43.blc",
+      "bytes": 8746644,
+      "path": "VFS/C3442D43/C3442D43.blc",
+      "sha256": "deb567cd8a5e7db25cf65a4044740fc6d33a0512a2fb11838de0296ddbbdc26c",
+      "zip_crc32": "d8f7b687"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/D2AB9E0682D9B60285DA8D78168EC51A.chk",
+      "bytes": 91814,
+      "path": "VFS/C3442D43/D2AB9E0682D9B60285DA8D78168EC51A.chk",
+      "sha256": "b8d12be73b58be1e40756ef1d35e8b514d0754320f01216c402e1c3506bdc98a",
+      "zip_crc32": "ae623e17"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/D8238E9330C769ED348CA7ECCC12F79F.chk",
+      "bytes": 773729,
+      "path": "VFS/C3442D43/D8238E9330C769ED348CA7ECCC12F79F.chk",
+      "sha256": "7b66c46e0599756da8b2a563f1401993576fb8ed6f6b559de1079739e4b0f78d",
+      "zip_crc32": "a786ba45"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/D97AA6E1DB8FCDA9826120F25050B1D6.chk",
+      "bytes": 507641,
+      "path": "VFS/C3442D43/D97AA6E1DB8FCDA9826120F25050B1D6.chk",
+      "sha256": "fe0e35f294b1c26223d3028821b24b5a0959910d45c53e91bb4bf434bbdcc2f5",
+      "zip_crc32": "3aa7f395"
+    },
+    {
+      "apk_entry": "assets/VFS/C3442D43/F0162AAD9A4B263F394403503E0CCDC7.chk",
+      "bytes": 2901287,
+      "path": "VFS/C3442D43/F0162AAD9A4B263F394403503E0CCDC7.chk",
+      "sha256": "3df2856939f60a7d604f86d248e58b15f96c2acdb94227c802ce9131a47b7fb9",
+      "zip_crc32": "c38690ac"
+    },
+    {
+      "apk_entry": "assets/VFS/DAFE52C9/DAFE52C9.blc",
+      "bytes": 73,
+      "path": "VFS/DAFE52C9/DAFE52C9.blc",
+      "sha256": "fb360e9b573340d0a897a17df13c4ee6f9d813c7bbab93e3c956da46ff244f10",
+      "zip_crc32": "667ce632"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/2054ECD70886F52043AA26706AFBF667.chk",
+      "bytes": 34757369,
+      "path": "VFS/F84BF5E6/2054ECD70886F52043AA26706AFBF667.chk",
+      "sha256": "53d16167f2890030a94afab3fdef22bea4e5d1a1e153c9a156cfa22f5e567d14",
+      "zip_crc32": "49538056"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/7A13972B3E37881ABA97D43610E826A0.chk",
+      "bytes": 22375517,
+      "path": "VFS/F84BF5E6/7A13972B3E37881ABA97D43610E826A0.chk",
+      "sha256": "ea05f544f785c35af4a72a82904d4ff314d53e156907b82d84da1a2f2a878794",
+      "zip_crc32": "33af2283"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/A1B9265DF73B5D9FA8DDAC7BB434D7F1.chk",
+      "bytes": 3109357,
+      "path": "VFS/F84BF5E6/A1B9265DF73B5D9FA8DDAC7BB434D7F1.chk",
+      "sha256": "0201dd20bfafd5e1442866f2c5ea36a1962902a32c5fc5874e3d74e107628ce6",
+      "zip_crc32": "46cf7f8f"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/CF229035CC1A16E2392C209181CB864C.chk",
+      "bytes": 5554580,
+      "path": "VFS/F84BF5E6/CF229035CC1A16E2392C209181CB864C.chk",
+      "sha256": "e6b6ff635553a192564d695bb7fe0718a3c08236e1859cfe561a110d6f76ca8b",
+      "zip_crc32": "272801d2"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/D748A0E98E05735387678EE3C33718F1.chk",
+      "bytes": 13580199,
+      "path": "VFS/F84BF5E6/D748A0E98E05735387678EE3C33718F1.chk",
+      "sha256": "c2f65ff707e5c52a75e2ad0df27ef155617cb1ae37ea4c9d33ace877dd4ae1a8",
+      "zip_crc32": "6a57157f"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/F84BF5E6.blc",
+      "bytes": 7683275,
+      "path": "VFS/F84BF5E6/F84BF5E6.blc",
+      "sha256": "6c5137a44a40da5c2cca7ea70635c2cdb044fd838a2ccd200073258e6d4f7f18",
+      "zip_crc32": "2db80b5b"
+    },
+    {
+      "apk_entry": "assets/VFS/F84BF5E6/FFE26A68C1D32A617AB5D74A7C264B9D.chk",
+      "bytes": 16237957,
+      "path": "VFS/F84BF5E6/FFE26A68C1D32A617AB5D74A7C264B9D.chk",
+      "sha256": "5fec19a31e131ccd473d26ebdfb9eaa455fb3ac66bee240b970645ea74f3ae48",
+      "zip_crc32": "c55c94bb"
+    },
+    {
+      "apk_entry": "assets/index_initial.json",
+      "bytes": 2468,
+      "path": "index_initial.json",
+      "sha256": "4ad4cd08849d787eb17fe366f996fc5b3c3e763f02e180fbca98b14476a97f0f",
+      "zip_crc32": "1d88da70"
+    },
+    {
+      "apk_entry": "assets/index_main.json",
+      "bytes": 16720,
+      "path": "index_main.json",
+      "sha256": "1e7171ec74bc329b3eefa2ca5a5306aa464c4a6e2d8ed42832753cbeb834e925",
+      "zip_crc32": "221c7245"
+    }
+  ],
+  "format": "endfield-apk-bundled-vfs-v1"
+}

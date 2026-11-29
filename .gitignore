@@ -1,0 +1,6 @@
+/payload/
+/.codex/
+/.download-receipts.json
+/.download-*
+__pycache__/
+*.part
