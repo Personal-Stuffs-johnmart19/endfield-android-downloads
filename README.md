@@ -48,6 +48,36 @@ The exporter copies the VFS blocks, chunks and root indexes from the supplied AP
 
 For client analysis, the Global native inventory identifies the APK members and checksums for `boot.config`, `global-metadata.dat` and ARM64 `libil2cpp.so` under `payload/android-1.7.2-v71/native/`. `manifests/android-1.7.2-v71-packages.json` records the five APKs pulled from the Global device.
 
+## Supplemental VFS and installed ARM64 libraries
+
+The [supplemental manifest](manifests/android-1.7.2-v71-installed-extras.json) records five Chinese audio and lip-sync chunks for VFS 29190603, totaling 1,811,195,096 bytes. Their live SHA-256 hashes and indexed VFS content MD5 values matched the staged files. Both root indexes and the two affected block descriptors matched the original 1,238-file snapshot. The chunks live under `installed-extras/device-files/VFS/` and can be added to a disposable VFS view for indexing. Ten Japanese and Korean audio and lip-sync chunks were still absent in this capture.
+
+The same manifest records all 29 installed ARM64 libraries. The installed copies matched the size and SHA-256 of their exact signed APK members. The inventory reuses `native/libil2cpp.so`, and the shared Unity `global-metadata.dat` also matched the existing local copy. For a fresh extraction, open the listed `member` from its `apk` under `packages/` and save it at `path`. To recheck a device, verify package `com.gryphline.endfield.gp` at version `1.7.2` v71 first. Hash only the listed library basenames under the package manager's declared `legacyNativeLibraryDir/arm64` and the listed `vfs_path` entries under the package's shared `files/VFS/`.
+
+Verify the staged files from the checkout root. The manifest stores MD5 in ordinary digest byte order. AnimeStudio JSONL emits `contentMd5` as a little-endian UInt128 in hex, so reverse the 16 bytes before comparing it with `vfs_content_md5`.
+
+```powershell
+$extras = Get-Content -Raw manifests/android-1.7.2-v71-installed-extras.json | ConvertFrom-Json
+foreach ($entry in ($extras.supplemental_vfs.files + $extras.installed_arm64_native.files)) {
+    $file = Get-Item -LiteralPath $entry.path -ErrorAction Stop
+    if ($file.Length -ne $entry.bytes -or (Get-FileHash -LiteralPath $file.FullName).Hash -ne $entry.sha256) {
+        throw "Size or SHA-256 mismatch on $($entry.path)"
+    }
+    if ($entry.vfs_content_md5 -and (Get-FileHash -LiteralPath $file.FullName -Algorithm MD5).Hash -ne $entry.vfs_content_md5) {
+        throw "VFS content MD5 mismatch on $($entry.path)"
+    }
+}
+```
+
+The local receipts in `payload/android-1.7.2-v71/installed-extras/` are `device-extras-receipt.json`, `apk-static-members-receipt.json`, and `native-libraries.json`. The APK receipt includes the additional Unity and Android presentation resources, with identical bytes stored only once.
+
+To verify and index the supplement directly, set `$cli` to the built AnimeStudio executable and use the original installed capture as the metadata fallback.
+
+```powershell
+$android = 'payload/android-1.7.2-v71'
+& $cli vfs-index -s "$android/installed-extras/device-files" --fallback-assets "$android/device-files" -b audio-chinese -b json-lip-chinese --verify-md5 --jsonl -o "$android/metadata/chinese-vfs-index.jsonl"
+```
+
 ## Search logical VFS files
 
 Build AnimeStudio from its `main` branch and run its Endfield CLI from this checkout. Set `$cli` to the built executable.
@@ -59,4 +89,4 @@ $android = 'payload/android-1.7.2-v71'
 rg -i 'FactoryBuildingItemTable' "$android/metadata/vfs-index.jsonl"
 ```
 
-The combined capture indexed 535,872 logical file references across 25 blocks. It includes 15 deferred audio and lip-sync chunk references for Chinese, Japanese and Korean that were absent on the phone and in the APK. Files referenced by those chunks appear in the index, and their chunk rows show `exists: false`. Use `--verify-md5` with a block or filename filter to check the corresponding present payloads. [AnimeStudio Endfield CLI guide](https://github.com/Personal-Stuffs-johnmart19/endfield-animestudio/blob/main/docs/ENDFIELD.md)
+The baseline capture indexed 535,872 logical file references across 25 blocks. Its index records 15 deferred audio and lip-sync chunk references with `exists: false`. The five later Chinese chunks are inventoried separately above. Use `--verify-md5` with a block or filename filter to check the corresponding present payloads. [AnimeStudio Endfield CLI guide](https://github.com/Personal-Stuffs-johnmart19/endfield-animestudio/blob/main/docs/ENDFIELD.md)

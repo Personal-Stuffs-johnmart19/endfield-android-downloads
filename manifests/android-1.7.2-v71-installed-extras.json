@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "platform": "android",
+  "package": "com.gryphline.endfield.gp",
+  "version": "1.7.2",
+  "version_code": 71,
+  "vfs_version": 29190603,
+  "baseline_manifest": "manifests/android-1.7.2-v71-installed-resources.json",
+  "supplemental_vfs": {
+    "file_count": 5,
+    "total_bytes": 1811195096,
+    "files": [
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/device-files/VFS/D3007764/5942BBA19E46A7101217FA33E9B65BA2.chk",
+        "vfs_path": "D3007764/5942BBA19E46A7101217FA33E9B65BA2.chk",
+        "block_type": "JsonLipChinese",
+        "bytes": 13793617,
+        "sha256": "11f248e8c4ccc1f4b312de24ab91063af5d5b013b0e1c03a7ddfd2e7c71a746c",
+        "vfs_content_md5": "65d84c4237ed090302a4851c2301f528"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/device-files/VFS/D3007764/60DDB5902702A36D961689C29C451F8F.chk",
+        "vfs_path": "D3007764/60DDB5902702A36D961689C29C451F8F.chk",
+        "block_type": "JsonLipChinese",
+        "bytes": 177884401,
+        "sha256": "7077612e4a9ee1ae8a3b55fbf8da83a49503c641fadf8f0bd6ac7625019f9a9b",
+        "vfs_content_md5": "ca21b7a87c6b83ad9d6c04fc77b78589"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/device-files/VFS/E1E7D7CE/0CA3C667B51D2E70ED28100646859323.chk",
+        "vfs_path": "E1E7D7CE/0CA3C667B51D2E70ED28100646859323.chk",
+        "block_type": "AudioChinese",
+        "bytes": 6830604,
+        "sha256": "1eaf3d68182c73332db31ae1e9226b0482f82aac4d8cde2d70400dcecc41dd8b",
+        "vfs_content_md5": "4ecd4360491c6a05a367bb1800fe8c12"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/device-files/VFS/E1E7D7CE/22787D86B95357C06C9BEF1EA9F81F96.chk",
+        "vfs_path": "E1E7D7CE/22787D86B95357C06C9BEF1EA9F81F96.chk",
+        "block_type": "AudioChinese",
+        "bytes": 1610609841,
+        "sha256": "240e9730bc7d6684d1153c5c22b455cfae8f298fe29f6ec658f5a1f16097d1d1",
+        "vfs_content_md5": "0784a6ae6abf884557819dd7b695217e"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/device-files/VFS/E1E7D7CE/603DB78D18B0386A10DA9B52D6945E7B.chk",
+        "vfs_path": "E1E7D7CE/603DB78D18B0386A10DA9B52D6945E7B.chk",
+        "block_type": "AudioChinese",
+        "bytes": 2076633,
+        "sha256": "2bf9805f6e8479680ebf69c7d7cdd2682c8ebd0b5a2ca3fc41251fa3f01a59f1",
+        "vfs_content_md5": "8be1946517866621a16adae73dd0607a"
+      }
+    ]
+  },
+  "installed_arm64_native": {
+    "file_count": 29,
+    "total_bytes": 582956792,
+    "files": [
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libAkSoundEngine.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libAkSoundEngine.so",
+        "bytes": 4537216,
+        "sha256": "bbfb113eb4a2eeb22f220361c4c59a28114a72666f42425aa5adf2e9ed4898eb"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libCrashSight.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libCrashSight.so",
+        "bytes": 921240,
+        "sha256": "c37d7b834897e21d43ebf3ef8c23d4c88586373f91919a89d427cef6b8b9bb14"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libDiscordChannel.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libDiscordChannel.so",
+        "bytes": 1383344,
+        "sha256": "4d4283b727f158bbfdff13a768aac2ed82d377f6b0d5db3a6a48e43502134b5c"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libHGEventlog.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libHGEventlog.so",
+        "bytes": 321328,
+        "sha256": "327b5b5d6c73ad43d3800e8d24cbbd95bc5ba56e9e125595789611ffdf257e6a"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libHGP.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libHGP.so",
+        "bytes": 1375856,
+        "sha256": "e7150501243a4ab429ed9b763376fde63dd7adc9049476c609b6c02c1a0b0320"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libMFRCConfig.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libMFRCConfig.so",
+        "bytes": 187656,
+        "sha256": "d46719f75cae096feb134604fcec8a0a440380cb61b75430c164c398d0c808f6"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libMFRCLayer_eco.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libMFRCLayer_eco.so",
+        "bytes": 942632,
+        "sha256": "257c268c29ae986c80bbb7a803f2523a8d482d94f265e5d682cb26bdd1561208"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libMFRC_SDK.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libMFRC_SDK.so",
+        "bytes": 404992,
+        "sha256": "442da789bb96524478b93fef875d45157c3c99abcfb02daf8689046563cfd261"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libNativeBridge.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libNativeBridge.so",
+        "bytes": 27584,
+        "sha256": "d6e3ba1d96e51dd8a04385cdd692a57bede52ef7eaae2384bd051aed181da71a"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libVkLayer_mfrc.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libVkLayer_mfrc.so",
+        "bytes": 218888,
+        "sha256": "b73e6e4cdcbcb403eb7cbafeeb6e8194a0a14276bdb67a2f8c780cba96f301d4"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/lib_burst_generated.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/lib_burst_generated.so",
+        "bytes": 16811440,
+        "sha256": "3e34926f3cad1077d878b01ce92e9a4a28c8c9f1c930cd3c381903d6441fa3b6"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libanogs.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libanogs.so",
+        "bytes": 5721816,
+        "sha256": "41c31ac92d7af97ef7e10915fbfabc129fae49252f6e5de29f367473a83757f7"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libanort.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libanort.so",
+        "bytes": 1878920,
+        "sha256": "e8974fb3bb4faecab51f4787b20df0f976300db9a8aeb3348fa1f8d7979ab8d8"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libbarhopper_v3.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libbarhopper_v3.so",
+        "bytes": 4946720,
+        "sha256": "ec09597e9eb3aee0eb55ae3366da0d4ba416f5aa35a1af0b3811f50ff46743a1"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libcri_mana_vpx.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libcri_mana_vpx.so",
+        "bytes": 461344,
+        "sha256": "cff400e2aff4b531644298f9c0730c7de7c147d3bbde1862441c68500bbf4472"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libcri_ware_unity.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libcri_ware_unity.so",
+        "bytes": 2206520,
+        "sha256": "21cd97ec31c03d804cbaa96e70b7f010e98425009fbfa05fb67e7a243e966961"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libdiscord_partner_sdk.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libdiscord_partner_sdk.so",
+        "bytes": 8631304,
+        "sha256": "8cee97e99bf5830c24752dc13db2cbf9fd84e898e5517889fd90c715797c529e"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libframeestimationVK.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libframeestimationVK.so",
+        "bytes": 732304,
+        "sha256": "4a3b1af65a6c14dffcf28f453abf61928e79d10ea9d0523b03eba640a97a1963"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libgtc4core.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libgtc4core.so",
+        "bytes": 1154024,
+        "sha256": "b050e1f5ebe70eaaa26d9f4c2601f59026cc462c8df514299d619ba09b05419a"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libhpatchz.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libhpatchz.so",
+        "bytes": 113512,
+        "sha256": "3f42c0fd285f737acdd1017d52487d7807a4b575c617128979196382a1c510e8"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libimage_processing_util_jni.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libimage_processing_util_jni.so",
+        "bytes": 29008,
+        "sha256": "3e0071afcdc7e321f839e196d266014182f18d0988e4455acc9857a085b2184e"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libmagt_sdk.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libmagt_sdk.so",
+        "bytes": 408624,
+        "sha256": "3a059c6583014e2d9682694790a3407b096e0e2c5d87c54ff52f53a815c95f18"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libmain.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libmain.so",
+        "bytes": 51456,
+        "sha256": "15ada73667d68f126dbc15dcbf3fc7640d5eaaa5b7cf9d02e975e0f097ea8aab"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libsdk_bc_lib.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libsdk_bc_lib.so",
+        "bytes": 3573056,
+        "sha256": "c3849e92333af7cc8c3e2eeb27d7a9f11943bc8e1d8b6ef401d0e19f633906d8"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libsmsdk.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libsmsdk.so",
+        "bytes": 826104,
+        "sha256": "5845ecb1f462ef7c33cab89b03e3895a631a9505d22609b9867769061f5af0b7"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libu8t.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libu8t.so",
+        "bytes": 4464,
+        "sha256": "d7a0756599fd13a296e85ff078746a5f0da7b9b91d712ab2ff14e53e31c6f7c5"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_config.arm64_v8a/lib/arm64-v8a/libunity.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libunity.so",
+        "bytes": 30470144,
+        "sha256": "93d046d05e2fdcb6506584a45fd32bf9607b95be5db6ebdc8266a9a470ff4f74"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/installed-extras/apk-members/split_gpdeku.config.arm64_v8a/lib/arm64-v8a/libgpdeku.so",
+        "apk": "split_gpdeku.config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libgpdeku.so",
+        "bytes": 376464,
+        "sha256": "6b508f500c97ac5b1bbeaadd1fe467dabb53f06e8705ab497ecbdeb48e98017e"
+      },
+      {
+        "path": "payload/android-1.7.2-v71/native/libil2cpp.so",
+        "apk": "split_config.arm64_v8a.apk",
+        "member": "lib/arm64-v8a/libil2cpp.so",
+        "bytes": 494238832,
+        "sha256": "612e417fb80e18d448e7fcb0caedb0071db2a6bce203dc35d74b3903370a338c"
+      }
+    ]
+  }
+}
